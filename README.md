@@ -31,5 +31,5 @@ This project is a Python-based AI music recommendation system using the Spotify 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/AI-Music-Recommendation.git
+git clone <repository URL>
 cd AI-Music
